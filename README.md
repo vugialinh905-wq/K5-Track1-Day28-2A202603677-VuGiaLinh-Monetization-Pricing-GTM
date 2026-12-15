@@ -115,9 +115,12 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: 1 người khác, không phải tác giả; có dùng ChatGPT khi viết câu trả lời
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có, hỏi lại đúng 3 câu
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| 5.800đ là giá khách trả thật cho mỗi cuộc, hay giá quy đổi rồi trả theo gói? | Ghi rõ trả cuối tháng theo số cuộc thật, khoảng 12.180.000đ/tháng |
+| 1.821đ mỗi cuộc đã gồm những chi phí gì? | Liệt kê: AI, gọi lại khi lỗi, hạ tầng, đọc lại 5% số cuộc; chưa gồm bán hàng |
+| Ngân sách CAC 100.279.296đ là cho một khách hay cho 9 trung tâm? | Ghi rõ là cho một trung tâm, bằng lãi gộp 12 tháng; 25.000.000đ là chi phí chốt một trung tâm |
+| (Hiểu nhầm, không phải câu hỏi) Túi nhân sự là bộ phận nhân sự | Đổi thành "ngân sách nhân sự (tiền lương tư vấn viên)" |

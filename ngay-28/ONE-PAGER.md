@@ -4,19 +4,19 @@
 
 ## 1 · Ai trả tiền
 
-- Túi tiền: nhân sự · Người duyệt chi: giám đốc trung tâm · Bị so với: 2 tư vấn viên ca tối và cuối tuần, 18.000.000đ/tháng
+- Túi tiền: ngân sách nhân sự (tiền lương tư vấn viên) · Người duyệt chi: giám đốc trung tâm · Bị so với: 2 tư vấn viên ca tối và cuối tuần, 18.000.000đ/tháng
 - Phạm vi: nhận hỏi đáp và đặt lịch học thử, 2.100 trong 3.000 cuộc/tháng / để người: 900 cuộc khó, gọi phụ huynh, chốt đăng ký
 
 ## 2 · Trả theo cái gì
 
 - Value metric: mỗi cuộc hội thoại hoàn thành (không chuyển người, phụ huynh không nhắn thêm trong 24 giờ) · Vì sao: attribution và autonomy trung bình, đếm được từ log; Fin của Intercom cũng tính theo cuộc giải quyết xong
-- Chi phí mỗi job: 1.821đ · Sàn: 5.462đ · Trần: 6.000đ · Giá bán: 5.800đ · Biên lãi gộp: 68,6%
+- Chi phí mỗi job: 1.821đ (gồm AI, gọi lại khi lỗi, hạ tầng, đọc lại 5% số cuộc; chưa gồm bán hàng) · Sàn: 5.462đ · Trần: 6.000đ · Giá bán: 5.800đ, trả cuối tháng theo số cuộc thật, khoảng 12.180.000đ/tháng · Biên lãi gộp: 68,6%
 - Ngưỡng sống còn: containment (tỷ lệ cuộc AI tự làm xong) ≥ 54,9% · Eval hiện tại: 70%
 
 ## 3 · Gặp khách ở đâu
 
 - Pain moment: 21h, phụ huynh nhắn hỏi học phí trên Zalo, tư vấn viên đang bận cuộc khác → Điểm nhúng: trong Zalo OA và fanpage của trung tâm
-- Kênh 90 ngày: Sales-led · Ngân sách CAC: 100.279.296đ · Chi phí thật: 25.000.000đ · Gấp: 4,0 lần
+- Kênh 90 ngày: Sales-led · Ngân sách CAC: 100.279.296đ cho một trung tâm (lãi gộp 12 tháng) · Chi phí thật: 25.000.000đ để chốt một trung tâm · Gấp: 4,0 lần
 - Tháng 1: 3 trung tâm, Founder tự cài và ngồi cùng ca tối · Tháng 2–3: thêm 6 trung tâm, 1 người bán · Tháng 4+: mở rộng khi ít nhất 8/9 trung tâm còn trả tiền
 
 ## 4 · Vì sao họ tin
