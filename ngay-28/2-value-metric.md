@@ -1,6 +1,6 @@
 # Trạm 2 · Đếm cái gì (ô 2)
 
-Cách làm: [docs/04](../docs/04-tram-2-dem-cai-gi.md). Giữ nguyên các tiêu đề `##`, cột đầu của bảng và chữ trước dấu `:`.
+Cách làm: [docs/04](../docs/04-tram-2-dem-cai-gi.md). Bài A · Trợ lý tư vấn buổi tối cho trung tâm tiếng Anh.
 
 ## Chấm hai trục
 
@@ -8,24 +8,24 @@ Theo thực tế hôm nay, không theo kế hoạch.
 
 | Trục | Mức (Thấp / Trung bình / Cao) | Bằng chứng (eval Day 21, log, …) |
 |---|---|---|
-| Attribution: đo được việc xong là nhờ AI không? | <!-- TODO --> | <!-- TODO --> |
-| Autonomy: AI tự làm từ đầu tới cuối, hay cần người? | <!-- TODO --> | <!-- TODO --> |
+| Attribution: đo được việc xong là nhờ AI không? | Trung bình | Log cho biết cuộc nào chỉ có trợ lý trả lời, không chuyển người, nên biết ai làm xong việc. Nhưng phụ huynh im lặng 24 giờ chưa chắc đã được giải đáp (đọc lại 5% số cuộc để kiểm), và chưa chứng minh được phụ huynh đăng ký khóa là nhờ trợ lý |
+| Autonomy: AI tự làm từ đầu tới cuối, hay cần người? | Trung bình | Đề bài A: eval và chạy thử cho thấy trợ lý tự làm xong 70% (2.100/3.000 cuộc); 30% (900 cuộc) vẫn cần tư vấn viên |
 
 ## Hai sản phẩm thật để so
 
-Mở link, tự xem trang giá, rồi mới ghi. AI hay bịa giá của sản phẩm khác. Ngày tra ghi dạng dd/mm/yyyy.
+Giá đọc trực tiếp trên trang giá của hãng. Quy đổi theo tỷ giá của đề 26.000đ/USD.
 
 | Sản phẩm | Làm việc gì giống bạn | Đơn vị đếm | Giá | Link trang giá | Ngày tra |
 |---|---|---|---|---|---|
-| <!-- TODO --> | | | | | |
-| <!-- TODO --> | | | | | |
+| Fin AI Agent (Intercom) | Tự trả lời tin nhắn của khách, ca không làm được thì chuyển người | Mỗi outcome, tối đa 1 lần một cuộc; khách xin gặp người thì không tính tiền | 0,99 USD/outcome (khoảng 25.740đ), chưa gồm phí helpdesk | https://fin.ai/pricing | 15/12/2026 |
+| Tidio (Lyro AI) | AI trả lời câu hỏi thường gặp cho doanh nghiệp nhỏ, phần còn lại chuyển nhân viên | Gói tháng theo hạn mức cuộc hội thoại, gộp cả cuộc AI và cuộc người trả lời | Growth từ 63 USD/tháng cho 100 cuộc, trả theo năm (khoảng 0,63 USD, tức 16.380đ/cuộc) | https://www.tidio.com/pricing/ | 15/12/2026 |
 
 ## Decision Note (3 câu)
 
-1. Đơn vị chọn: <!-- TODO: Seat / Usage / Outcome / Hybrid, và đếm đúng cái gì -->
-2. Attribution và autonomy, bằng chứng: <!-- TODO: ở mức nào, bằng chứng gì -->
-3. Lệch khỏi gợi ý của ma trận, lý do thị trường: <!-- TODO: lệch thì vì sao (như BIVA vẫn bán theo phút); không lệch thì nói vì sao -->
+1. Đơn vị chọn: Outcome ở mức hẹp, tính tiền theo mỗi cuộc hội thoại hoàn thành đúng định nghĩa job ở Trạm 1; cuộc chuyển tư vấn viên không tính tiền.
+2. Attribution và autonomy, bằng chứng: cả hai ở mức trung bình, vì log chỉ ra được cuộc nào trợ lý tự làm xong và eval cho containment 70%, nhưng chưa có bằng chứng nối tới đăng ký khóa học nên không tính tiền theo lịch học thử hay học viên mới.
+3. Lệch khỏi gợi ý của ma trận, lý do thị trường: hai trục trung bình thì nghiêng về hybrid, nhưng chọn tính theo cuộc hoàn thành vì Fin đã bán theo cách này, trung tâm chỉ trả cho việc tư vấn viên không phải làm và tự đối chiếu được bằng log; để hóa đơn dễ đoán như trả lương, hợp đồng có mức trần mỗi tháng (chốt số ở Trạm 3).
 
 ## Nếu chọn hybrid
 
-- Phần nền cố định mua được: <!-- TODO: số ghế, hạn mức, cam kết. Không chọn hybrid thì ghi "Không chọn hybrid" -->
+- Phần nền cố định mua được: Không chọn hybrid
