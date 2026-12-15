@@ -24,7 +24,7 @@ Giá đọc trực tiếp trên trang giá của hãng. Quy đổi theo tỷ gi�
 
 1. Đơn vị chọn: Outcome ở mức hẹp, tính tiền theo mỗi cuộc hội thoại hoàn thành đúng định nghĩa job ở Trạm 1; cuộc chuyển tư vấn viên không tính tiền.
 2. Attribution và autonomy, bằng chứng: cả hai ở mức trung bình, vì log chỉ ra được cuộc nào trợ lý tự làm xong và eval cho containment 70%, nhưng chưa có bằng chứng nối tới đăng ký khóa học nên không tính tiền theo lịch học thử hay học viên mới.
-3. Lệch khỏi gợi ý của ma trận, lý do thị trường: hai trục trung bình thì nghiêng về hybrid, nhưng chọn tính theo cuộc hoàn thành vì Fin đã bán theo cách này, trung tâm chỉ trả cho việc tư vấn viên không phải làm và tự đối chiếu được bằng log; không đặt trần hóa đơn, đổi lại hóa đơn thay đổi theo tháng nên chúng tôi báo trước mức dự kiến dựa trên số cuộc tháng trước.
+3. Lệch khỏi gợi ý của ma trận, lý do thị trường: có lệch. Ma trận chỉ gợi ý outcome khi cả hai trục cao; sản phẩm này ở mức trung bình, nằm giữa bốn ô, và slide khuyên hybrid khi chưa chắc. Vẫn chọn tính theo cuộc hoàn thành vì chỉ thu tiền cho việc hẹp mà log chỉ ra được ai làm xong, không thu theo lịch học thử hay đăng ký; Fin đã bán theo cách này; và trung tâm chỉ trả cho việc tư vấn viên không phải làm. Hai điều kiện đi kèm: hai bên ký định nghĩa "cuộc hoàn thành" trong hợp đồng, và có báo cáo eval (hạn 29/12/2026, xem Trạm 5) trước khi xuất hóa đơn đầu tiên. Không đặt trần hóa đơn nên hóa đơn thay đổi theo tháng; chúng tôi báo trước mức dự kiến dựa trên số cuộc tháng trước.
 
 ## Nếu chọn hybrid
 
