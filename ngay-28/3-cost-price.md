@@ -37,10 +37,10 @@ Cách làm: [docs/05](../docs/05-tram-3-chi-phi-va-gia.md). Mọi số chép t�
 
 - Một câu: Containment phải từ 54,9% trở lên để biên lãi gộp đạt 60% ở giá 5.800đ; eval hiện tại 70%, dư 15,1 điểm.
 
-Biên lãi gộp theo containment (vùng nháp tab `price`, cột G–H): 50% → 56,1%; 60% → 63,4%; 70% → 68,6%; 80% → 72,5%; 90% → 75,6%. Các số này chưa tính trần hóa đơn: khi chạm trần 12.600.000đ (containment khoảng 72% trở lên), biên dừng ở 69,7% = 1 − 3.823.392 ÷ 12.600.000.
+Biên lãi gộp theo containment (vùng nháp tab `price`, cột G–H): 50% → 56,1%; 60% → 63,4%; 70% → 68,6%; 80% → 72,5%; 90% → 75,6%.
 
 ## Điểm yếu cần nói trước
 
-- Trần hóa đơn: 12.600.000đ một tháng cho mức dùng tới 3.000 cuộc, bằng giá trần. Ở giá 5.800đ, mức này chạm khi có khoảng 2.172 cuộc hoàn thành (containment khoảng 72%).
+- Không đặt trần hóa đơn: containment lên 80% thì trung tâm trả 2.400 × 5.800 = 13.920.000đ một tháng, vượt mốc 12.600.000đ (70% lương ca tối). Giá mỗi cuộc không đổi và số cuộc chuyển người giảm từ 900 xuống 600, nhưng cần nói trước điều này khi ký.
 - Phần công trung tâm vẫn gánh: cộng 5.400.000đ xử lý 900 cuộc chuyển, trung tâm tốn 12.180.000 + 5.400.000 = 17.580.000đ, gần bằng 18.000.000đ đang trả. Vậy phần tiết kiệm tiền là nhỏ; lợi ích chính là phụ huynh được trả lời ngay buổi tối và cuối tuần.
 - Mốc 18.000.000đ chỉ là lương ca tối và cuối tuần, trong khi 2.100 cuộc tính cả ngày. Giảm được bao nhiêu công ban ngày: chưa có số, cần hỏi trung tâm.
